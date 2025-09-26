@@ -90,7 +90,8 @@ document.addEventListener('DOMContentLoaded', () => {
         setearSelect(selectSucursal, "");
         await Promise.all([
             cargarBodegas(),
-            cargarMonedas()
+            cargarMonedas(),
+            cargarSucursales()
         ]);
     })();
 }); 

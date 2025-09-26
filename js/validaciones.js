@@ -160,12 +160,13 @@ document.addEventListener('DOMContentLoaded', () => {
             if (json.ok) {
                 // generamos la alerta de que todo salio bien
                 alert('Producto guardado con éxito (ID: ' + json.id_producto + ').');
-                // Reseteamos todo
                 form.reset();
-                // se deja la sucursal en vacio hasta que se vuelva a elegir una Bodega
-                const crearOpcion = (value, text) => { const o = document.createElement('option'); o.value = value; o.textContent = text; return o; };
+                // Reseteamos todo
                 selectSucursal.innerHTML = '';
-                selectSucursal.appendChild(crearOpcion('', 'Seleccione una Sucursal'));
+                const opt = document.createElement('option');
+                opt.value = '';
+                opt.textContent = '';
+                selectSucursal.appendChild(opt);
             } else {
                 alert('Error al guardar: ' + (json.error || 'Desconocido'));
             }

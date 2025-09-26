@@ -18,11 +18,11 @@
             <div class="row">
                 <div class="container-data">
                     <label for="codigo">Código</label>
-                    <input type="text" name="codigo" id="codigo" placeholder="Inserte código de producto">
+                    <input type="text" name="codigo" id="codigo" placeholder="">
                 </div>
                 <div class="container-data">
                     <label for="nombre">Nombre</label>
-                    <input type="text" name="nombre" id="nombre" placeholder="Inserte nombre del producto">
+                    <input type="text" name="nombre" id="nombre" placeholder="">
                 </div>
             </div>
             <!-- contenedor de bodega y sucursal,se puede reutilizar el div de row para el resto del formulario -->
@@ -50,7 +50,7 @@
                 </div>
                 <div class="container-data">
                     <label for="precio">Precio</label>
-                    <input type="text" name="precio" id="precio" placeholder="Inserte precio del producto">
+                    <input type="text" name="precio" id="precio" placeholder="">
                 </div>
             </div>
             <!-- contenedor de checkbox -->
