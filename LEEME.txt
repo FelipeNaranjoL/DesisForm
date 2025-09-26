@@ -1,0 +1,57 @@
+Proyecto DesisForm
+Tecnologías utilizadas
+
+XAMPP: 3.3.0
+
+PHP: 8.0.30
+
+phpMyAdmin (motor de datos): 5.2.1
+
+Instalación paso a paso
+
+1. Instalar XAMPP
+
+Descarga la versión adecuada para tu sistema operativo desde:
+https://www.apachefriends.org/es/download.html
+
+Instala XAMPP y, si es necesario, configura las variables de entorno (normalmente no hace falta en Windows).
+
+Abre el XAMPP Control Panel como administrador (Menú Inicio → busca “XAMPP” → clic derecho → Ejecutar como administrador).
+
+Inicia los servicios Apache y MySQL.
+
+Comprueba en el navegador: http://localhost/dashboard/
+
+Si funciona, verás la página de bienvenida de XAMPP.
+
+Si hay conflictos de puertos u otros problemas, revisa este video:
+https://www.youtube.com/watch?v=Ucm3vPu6448
+
+2. Descargar y ubicar el proyecto
+
+Descarga el repositorio desde:
+https://github.com/FelipeNaranjoL/DesisForm
+
+Copia la carpeta del proyecto dentro de:
+
+C:\xampp\htdocs
+
+3. Configurar la base de datos
+
+Abre phpMyAdmin desde el panel de XAMPP (botón Admin en MySQL o visita http://localhost/phpmyadmin).
+
+Ve a la pestaña SQL.
+
+Copia y pega todo el contenido del archivo .sql que está en la carpeta sql del proyecto.
+
+Haz clic en Continuar para ejecutar las sentencias y crear la base de datos con sus tablas y datos iniciales.
+
+4. Ejecutar el proyecto
+
+Asegúrate de que Apache y MySQL estén corriendo en XAMPP.
+
+Abre en tu navegador:
+
+http://localhost/DesisForm-main/
+
+Si todo está correcto, deberías ver la página principal del formulario.

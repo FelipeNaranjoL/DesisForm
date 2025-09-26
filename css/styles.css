@@ -1,0 +1,93 @@
+/* cuerpo del html */
+body{
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 15px;
+}
+
+/* contenedor principal del formulario */
+.container{
+    background: white;
+    padding: 25px 40px;
+    border-radius: 8px;
+    margin:20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* titulo del formulario */
+.container h1{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+/* contenedor individual de los label del formulario */
+.row{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+/* aplicamos mayor responsividad del contenido en caso de que sea mas grande o pequeña la pantalla */
+.row .container-data{
+    flex: 1;
+}
+
+/* damos espacio por debajo de cada contenedor de datos */
+.container-data{
+    margin-bottom: 10px
+}
+
+/* damos formato a los input,select y textarea dentro de los contenedores de datos */
+.container-data input[type="text"],
+.container-data select,
+.container-data textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 8px;
+    font-size: 16px;
+    border: 1px solid gray;
+    background-color: white;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* grupo de checkbox responsivos y con espacio para evitar que se vea muy apretado */
+.checkbox{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 10px 0 15px 0;
+}
+/* añadimos espaciado a la izquierda del label */
+.container-data .checkbox label{
+    margin: 0 10px 0 0;
+}
+
+/* añadimos espaciado a la izquierda del input */
+.container-data .checkbox input{
+    margin: 0 10px 0 5px;
+}
+
+
+
+/* damos estilo al contenedor del boton guardar */
+.boton-guardar{
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* damos estilo al elemento button */
+button{
+    background-color: #1aab8a;
+    color: white;
+    padding: 10px 60px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
